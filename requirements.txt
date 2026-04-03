@@ -1,0 +1,14 @@
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+plotly>=5.14.0
+torch>=2.0.0
+torchdiffeq>=0.2.3
+scikit-learn>=1.2.0
+pandas>=2.0.0
+tqdm>=4.65.0
+networkx>=3.1
+astropy>=5.3
+dash>=2.10.0
+kaleido>=0.2.1
+imageio>=2.28.0
