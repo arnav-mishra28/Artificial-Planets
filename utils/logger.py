@@ -1,23 +1,27 @@
 import logging
 import os
 import sys
+from utils.config import LOG_DIR
 
 
-def get_logger(name: str, log_dir="D:/ArtificialPlanets/outputs/logs") -> logging.Logger:
-    os.makedirs(log_dir, exist_ok=True)
+def get_logger(name: str) -> logging.Logger:
+    os.makedirs(LOG_DIR, exist_ok=True)
     logger = logging.getLogger(name)
     logger.setLevel(logging.DEBUG)
 
     if not logger.handlers:
-        # File handler — UTF-8 so special characters are stored correctly
+        # File handler — UTF-8 encoded
         fh = logging.FileHandler(
-            os.path.join(log_dir, f"{name}.log"),
+            os.path.join(LOG_DIR, f"{name}.log"),
             encoding="utf-8"
         )
 
-        # Stream handler — force UTF-8 on Windows console (fixes UnicodeEncodeError)
+        # Stream handler — UTF-8 for Windows console
         ch = logging.StreamHandler(
-            stream=open(sys.stdout.fileno(), mode="w", encoding="utf-8", buffering=1)
+            stream=open(sys.stdout.fileno(),
+                        mode="w",
+                        encoding="utf-8",
+                        buffering=1)
         )
 
         fmt = logging.Formatter(

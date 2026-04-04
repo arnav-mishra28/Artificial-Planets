@@ -1,0 +1,9 @@
+2026-04-04 07:23:26,338 | INFO | TGN | Training TGN ...
+2026-04-04 07:23:28,035 | INFO | TGN |   Epoch 20/150 | Loss: 0.0138
+2026-04-04 07:23:29,346 | INFO | TGN |   Epoch 40/150 | Loss: 0.0117
+2026-04-04 07:23:30,749 | INFO | TGN |   Epoch 60/150 | Loss: 0.0110
+2026-04-04 07:23:31,794 | INFO | TGN |   Epoch 80/150 | Loss: 0.0109
+2026-04-04 07:23:32,706 | INFO | TGN |   Epoch 100/150 | Loss: 0.0111
+2026-04-04 07:23:33,480 | INFO | TGN |   Epoch 120/150 | Loss: 0.0111
+2026-04-04 07:23:34,306 | INFO | TGN |   Epoch 140/150 | Loss: 0.0109
+2026-04-04 07:23:34,838 | INFO | TGN | TGN training complete.

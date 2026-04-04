@@ -1,0 +1,45 @@
+2026-04-04 07:22:14,940 | INFO | Main | ARTIFICIAL PLANETS SIMULATION - START
+2026-04-04 07:22:14,941 | INFO | Main | All outputs -> D:/ArtificialPlanets/outputs/
+2026-04-04 07:22:14,941 | INFO | Main | ============================================================
+2026-04-04 07:22:14,941 | INFO | Main | STEP 1 - Generating stellar and planetary datasets
+2026-04-04 07:22:15,117 | INFO | Main |   Stars: 500 | Planets: 1500
+2026-04-04 07:22:15,118 | INFO | Main | ============================================================
+2026-04-04 07:22:15,118 | INFO | Main | STEP 2 - Training Physics-Informed Neural Network (PINN)
+2026-04-04 07:22:26,433 | INFO | Main | PINN training complete.
+2026-04-04 07:22:26,434 | INFO | Main | ============================================================
+2026-04-04 07:22:26,435 | INFO | Main | STEP 3 - Training VAE + Diffusion Model
+2026-04-04 07:22:49,106 | INFO | Main | VAE + Diffusion training complete.
+2026-04-04 07:22:49,106 | INFO | Main | ============================================================
+2026-04-04 07:22:49,106 | INFO | Main | STEP 4 - Generating 8 artificial planets
+2026-04-04 07:22:49,901 | INFO | Main |   ArtPlanet-001: orbit=5.190000057220459 AU | hab=0.3 | HZ=False
+2026-04-04 07:22:49,902 | INFO | Main |   ArtPlanet-002: orbit=7.215000152587891 AU | hab=0.3 | HZ=False
+2026-04-04 07:22:49,903 | INFO | Main |   ArtPlanet-003: orbit=0.30300000309944153 AU | hab=0.3 | HZ=False
+2026-04-04 07:22:49,903 | INFO | Main |   ArtPlanet-004: orbit=6.543000221252441 AU | hab=0.3 | HZ=False
+2026-04-04 07:22:49,904 | INFO | Main |   ArtPlanet-005: orbit=1.3910000324249268 AU | hab=0.55 | HZ=True
+2026-04-04 07:22:49,904 | INFO | Main |   ArtPlanet-006: orbit=4.928999900817871 AU | hab=0.3 | HZ=False
+2026-04-04 07:22:49,905 | INFO | Main |   ArtPlanet-007: orbit=6.757999897003174 AU | hab=0.3 | HZ=False
+2026-04-04 07:22:49,906 | INFO | Main |   ArtPlanet-008: orbit=5.932000160217285 AU | hab=0.2 | HZ=False
+2026-04-04 07:22:49,906 | INFO | Main | ============================================================
+2026-04-04 07:22:49,906 | INFO | Main | STEP 5 - Simulating star lifecycles
+2026-04-04 07:22:49,913 | INFO | Main |   G-type: 16 snapshots | Final: White Dwarf
+2026-04-04 07:22:49,917 | INFO | Main |   B-type: 16 snapshots | Final: Neutron Star
+2026-04-04 07:22:49,921 | INFO | Main |   M-dwarf: 15 snapshots | Final: White Dwarf
+2026-04-04 07:22:49,921 | INFO | Main | ============================================================
+2026-04-04 07:22:49,921 | INFO | Main | STEP 6 - Simulating planet evolution
+2026-04-04 07:22:49,929 | INFO | Main |   ArtPlanet-001: final hab=0.3 | T=137K
+2026-04-04 07:22:49,935 | INFO | Main |   ArtPlanet-002: final hab=0.3 | T=120K
+2026-04-04 07:22:49,942 | INFO | Main |   ArtPlanet-003: final hab=0.3 | T=463K
+2026-04-04 07:22:49,944 | INFO | Main | ============================================================
+2026-04-04 07:22:49,944 | INFO | Main | STEP 7 - RL orbital stability optimization
+2026-04-04 07:23:26,220 | INFO | Main |   RL complete. Final 50-ep avg: -68.23
+2026-04-04 07:23:26,230 | INFO | Main | ============================================================
+2026-04-04 07:23:26,231 | INFO | Main | STEP 8 - Temporal Graph Network
+2026-04-04 07:23:34,840 | INFO | Main |   TGN training complete.
+2026-04-04 07:23:34,841 | INFO | Main | ============================================================
+2026-04-04 07:23:34,841 | INFO | Main | STEP 9 - Rendering 3D visualizations
+2026-04-04 07:23:36,447 | INFO | Main | ============================================================
+2026-04-04 07:23:36,447 | INFO | Main | STEP 10 - Rendering 2D maps and charts
+2026-04-04 07:23:59,228 | INFO | Main | ============================================================
+2026-04-04 07:23:59,229 | INFO | Main | SIMULATION COMPLETE - Launching dashboard...
+2026-04-04 07:23:59,230 | INFO | Main | Charts   -> D:/ArtificialPlanets/outputs/charts/
+2026-04-04 07:23:59,230 | INFO | Main | Most habitable: ArtPlanet-005 | Score=0.55
