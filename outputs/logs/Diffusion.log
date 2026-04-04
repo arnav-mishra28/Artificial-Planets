@@ -1,9 +1,0 @@
-2026-04-04 07:22:48,218 | INFO | Diffusion | Training Diffusion Model …
-2026-04-04 07:22:48,361 | INFO | Diffusion |   Epoch 20/150 | Loss: 0.9515
-2026-04-04 07:22:48,458 | INFO | Diffusion |   Epoch 40/150 | Loss: 0.6703
-2026-04-04 07:22:48,558 | INFO | Diffusion |   Epoch 60/150 | Loss: 0.5329
-2026-04-04 07:22:48,690 | INFO | Diffusion |   Epoch 80/150 | Loss: 0.5507
-2026-04-04 07:22:48,803 | INFO | Diffusion |   Epoch 100/150 | Loss: 0.4580
-2026-04-04 07:22:48,909 | INFO | Diffusion |   Epoch 120/150 | Loss: 0.4214
-2026-04-04 07:22:49,036 | INFO | Diffusion |   Epoch 140/150 | Loss: 0.4547
-2026-04-04 07:22:49,105 | INFO | Diffusion | Diffusion model trained.

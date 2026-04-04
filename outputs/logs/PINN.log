@@ -1,9 +1,0 @@
-2026-04-04 07:22:18,617 | INFO | PINN | Training PINN …
-2026-04-04 07:22:19,711 | INFO | PINN |   Epoch 20/150 | Data: 0.0105 | Physics: 0.2310
-2026-04-04 07:22:20,834 | INFO | PINN |   Epoch 40/150 | Data: 0.0105 | Physics: 0.2133
-2026-04-04 07:22:21,820 | INFO | PINN |   Epoch 60/150 | Data: 0.0109 | Physics: 0.2058
-2026-04-04 07:22:22,798 | INFO | PINN |   Epoch 80/150 | Data: 0.0115 | Physics: 0.1993
-2026-04-04 07:22:23,775 | INFO | PINN |   Epoch 100/150 | Data: 0.0115 | Physics: 0.1993
-2026-04-04 07:22:24,797 | INFO | PINN |   Epoch 120/150 | Data: 0.0114 | Physics: 0.1998
-2026-04-04 07:22:25,907 | INFO | PINN |   Epoch 140/150 | Data: 0.0114 | Physics: 0.1998
-2026-04-04 07:22:26,429 | INFO | PINN | PINN saved → D:\MY WORK\Artificial Planets\outputs\models_saved\pinn.pt

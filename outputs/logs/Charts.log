@@ -1,9 +1,0 @@
-2026-04-04 07:23:36,758 | INFO | Charts | Habitability dashboard saved -> D:\MY WORK\Artificial Planets\outputs\charts\habitability_dashboard.html
-2026-04-04 07:23:38,422 | INFO | Charts | Lifecycle curves saved -> D:\MY WORK\Artificial Planets\outputs\charts\lifecycle_G_type.html
-2026-04-04 07:23:39,878 | INFO | Charts | Lifecycle curves saved -> D:\MY WORK\Artificial Planets\outputs\charts\lifecycle_B_type.html
-2026-04-04 07:23:41,120 | INFO | Charts | Lifecycle curves saved -> D:\MY WORK\Artificial Planets\outputs\charts\lifecycle_M_dwarf.html
-2026-04-04 07:23:41,327 | INFO | Charts | Planet evolution chart saved -> D:\MY WORK\Artificial Planets\outputs\charts\planet_evolution_ArtPlanet-001.html
-2026-04-04 07:23:41,514 | INFO | Charts | Planet evolution chart saved -> D:\MY WORK\Artificial Planets\outputs\charts\planet_evolution_ArtPlanet-002.html
-2026-04-04 07:23:41,710 | INFO | Charts | Planet evolution chart saved -> D:\MY WORK\Artificial Planets\outputs\charts\planet_evolution_ArtPlanet-003.html
-2026-04-04 07:23:42,880 | INFO | Charts | Disk profile saved -> D:\MY WORK\Artificial Planets\outputs\charts\disk_profile.html
-2026-04-04 07:23:43,091 | INFO | Charts | RL rewards chart saved -> D:\MY WORK\Artificial Planets\outputs\charts\rl_rewards.html
